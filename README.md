@@ -2,7 +2,7 @@
 
 Um CRUD simples de tarefas construído com Laravel, MySQL e Blade.
 
-![Screenshot da aplicação](public/screenshot.png)
+![Screenshot da aplicação](public/exemple.png)
 
 ---
 
